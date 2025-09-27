@@ -1,0 +1,22 @@
+.b1 {
+    background-image: url(elcielo-restaurant-bogota.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    }
+.b2{
+    background-image: url(fundo-de-madeira.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+    h1,h2,h3,h4,h5,h6,a {
+        color: white;
+        font-style: oblique;
+    }
+    ul{
+        list-style-type: none;
+    }
+    
+    .divdef{
+        display: flex;
+        justify-content: space-between;
+    }
